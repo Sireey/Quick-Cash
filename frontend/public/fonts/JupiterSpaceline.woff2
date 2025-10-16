@@ -1,0 +1,12 @@
+# Jupiter Spaceline Font Placeholder
+
+This is a placeholder file for the Jupiter Spaceline font. In a real implementation, you would:
+
+1. Obtain the actual Jupiter Spaceline font file (.woff2 format)
+2. Place it in the public/fonts/ directory
+3. Ensure the font file is properly licensed for web use
+
+For development purposes, the CSS will fall back to system fonts:
+- 'Inter', 'SF Pro Text', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', 'Helvetica Neue', Arial
+
+The component will still work perfectly with the fallback fonts, maintaining the sci-fi aesthetic through styling and effects.
